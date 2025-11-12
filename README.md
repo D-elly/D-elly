@@ -13,19 +13,14 @@ Estudo **Ciência da Computação** (atualmente no 4º período) e estou me desa
 ---
 
 ### 📊 Estatísticas
-
+<p align="center">
 <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=D-elly&theme=oceanic-next&mode=weekly" alt="GitHub Streak" /></a>
-
-<p align="right">
   <img width="340" src="https://github-readme-stats.vercel.app/api/top-langs/?username=D-elly&layout=compact&langs_count=6&theme=tokyonight" alt="Top Linguagens de D-elly" />
 </p>
 
 ---
 
 ### 📫 Como me encontrar:
-
-Você pode me enviar um e-mail ou me encontrar no LinkedIn!
-
 <p align="left">
   <a href="mailto:s.almeida.danielly@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
