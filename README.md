@@ -22,7 +22,13 @@ Estudo **Ciência da Computação** (atualmente no 4º período) e estou me desa
 
 ### 📫 Como me encontrar:
 <p align="left">
-  <a href="mailto:s.almeida.danielly@gmail.com" target="_blank">
+    <a href="mailto:s.almeida.danielly@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    </a>
+    <a href="https://www.linkedin.com/in/danielly-santos-393905300" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://lattes.cnpq.br/4132458009362975" target="_blank">
+    <img src="https://img.shields.io/badge/Lattes-000000?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTE5LjYgMTYuNzI3TDcuNDkgNS40NzIgMi40MyA5LjA2djEwLjM4OWw3LjU0My03LjU0MiAxMi4yNSA4Ljc5NVoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNC4zOSA0LjM5TDcuNSA3LjUgMTAuNjEgNC4zOUwxMi4xMiA2IDcuNSA5LjY4IDAgNi41MjdIMjBWMjQuMDAxaC0uMDI0TDE4LjggMTMuNjM3IDcuNSA0LjM5eiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==" alt="Lattes"/>
   </a>
   </p>
