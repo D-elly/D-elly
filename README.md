@@ -1,6 +1,6 @@
 ### Oiii, pode me chamar de Delly👋
 
-Estudo **Ciência da Computação** (atualmente no 4º período) e estou me desafiando na área de hardware
+Estudo **Ciência da Computação** (atualmente no 5º período) e estou me desafiando na área de hardware
 
 ---
 
